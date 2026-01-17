@@ -1,0 +1,7 @@
+{
+  "name": "من سيربح المليون - Gemini Edition",
+  "description": "A high-fidelity clone of the famous 'Who Wants to Be a Millionaire?' show in Arabic, powered by Gemini API for dynamic question generation and lifelines.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

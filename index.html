@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من سيربح المليون</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #01041d;
+            color: white;
+            overflow-x: hidden;
+        }
+        .diamond-shape {
+            clip-path: polygon(5% 50%, 0% 50%, 5% 0%, 95% 0%, 100% 50%, 95% 100%, 5% 100%);
+        }
+        @keyframes pulse-gold {
+            0%, 100% { border-color: #ffd700; box-shadow: 0 0 5px #ffd700; }
+            50% { border-color: #fff; box-shadow: 0 0 20px #ffd700; }
+        }
+        .correct-answer {
+            background: linear-gradient(to right, #1a4d1a, #2eb82e, #1a4d1a) !important;
+            animation: pulse-gold 0.5s infinite;
+        }
+        .wrong-answer {
+            background: linear-gradient(to right, #4d1a1a, #b82e2e, #4d1a1a) !important;
+        }
+        .selected-answer {
+            background: linear-gradient(to right, #4d3d1a, #b89a2e, #4d3d1a) !important;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+    "recharts": "https://esm.sh/recharts@^3.6.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
